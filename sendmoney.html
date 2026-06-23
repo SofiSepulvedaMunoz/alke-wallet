@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Alke Wallet - Enviar Dinero</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg w-100 position-absolute" style="top: 0;">
+    <a class="navbar-brand text-white" href="#">Alke Wallet</a>
+    <div class="ml-auto pr-3">
+      <span class="navbar-text text-white">¡Bienvenid@!</span>
+    </div>
+  </nav>
+  <div class="container">
+    <h2>Enviar Dinero</h2>
+    <div id="statusNotice" class="alert d-none text-center py-2 mb-3"></div>
+    
+    <form id="searchForm" class="mb-3">
+      <div class="form-group">
+        <label for="searchContact">Buscar en la agenda de transferencias:</label>
+        <input type="text" class="form-control" id="searchContact" placeholder="Buscar contacto por nombre">
+        <datalist id="contactosSugeridos">
+          <option value="John Doe">
+          <option value="Jane Smith">
+        </datalist>
+        <button type="submit" class="btn btn-primary btn-block mt-2">Buscar</button>
+      </div>
+    </form>
+    
+    <button type="button" id="btnToggleContactForm" class="btn btn-primary btn-block mb-3">Agregar nuevo contacto</button>
+    
+    <div id="contactFormContainer" class="card p-3 mb-3 d-none">
+      <h5>Nuevo Contacto</h5>
+      <form id="contactForm">
+        <div class="form-group">
+          <label>Nombre y Apellido:</label>
+          <input type="text" id="modalName" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Número de CBU:</label>
+          <input type="number" id="modalCbu" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Alias:</label>
+          <input type="text" id="modalAlias" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Nombre del Banco:</label>
+          <input type="text" id="modalBank" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-success btn-block">Guardar contacto</button>
+        <button type="button" id="btnCancelContact" class="btn btn-light btn-block mt-1">Cancelar</button>
+      </form>
+    </div>
+
+    <h3>Contactos</h3>
+    <ul id="contactList" class="list-group mb-3">
+      <li class="list-group-item" data-name="John Doe">
+        <div class="contact-info">
+          <span class="contact-name">John Doe</span>
+          <span class="contact-details">CBU: 123456789, Alias: john.doe, Banco: ABC Bank</span>
+        </div>
+      </li>
+      <li class="list-group-item" data-name="Jane Smith">
+        <div class="contact-info">
+          <span class="contact-name">Jane Smith</span>
+          <span class="contact-details">CBU: 987654321, Alias: jane.smith, Banco: XYZ Bank</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="form-group">
+      <label for="sendAmount">Monto a enviar:</label>
+      <input type="number" class="form-control" id="sendAmount" placeholder="Monto a transferir">
+    </div>
+    
+    <button type="button" id="btnSendMoney" class="btn btn-primary btn-block d-none">Enviar dinero</button>
+    <a href="#" id="linkVolver" class="btn btn-secondary btn-block">Volver al menú principal</a>
+  </div>
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="js/sendmoney.js"></script> 
+</body>

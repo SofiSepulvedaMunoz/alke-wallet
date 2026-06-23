@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Alke Wallet - Últimos movimientos</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg w-100 position-absolute" style="top: 0;">
+    <a class="navbar-brand text-white" href="#">Alke Wallet</a>
+    <div class="ml-auto pr-3">
+      <span class="navbar-text text-white">¡Bienvenid@!</span>
+    </div>
+  </nav>
+  <div class="container">
+    <h2>Últimos movimientos</h2>
+
+    <div class="form-group">
+      <label for="filtroTipo">Filtrar por tipo de movimiento:</label>
+      <select id="filtroTipo" class="form-control">
+        <option value="todos">Todos los movimientos</option>
+        <option value="compra">Compra</option>
+        <option value="deposito">Depósito</option>
+        <option value="transferencia">Transferencia recibida/enviada</option>
+      </select>
+    </div>
+
+    <ul class="list-group" id="movimientosContainer"></ul>
+
+    <a href="#" id="linkVolver" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
+  </div>
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+<script src="js/transactions.js"></script> 
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* Estilos compartidos */
+body {
+  background-color: #f4f6f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  padding-top: 80px;
+}
+
+.navbar {
+  background-color: #da459c;
+  color: white !important;
+}
+.container {
+  max-width: 400px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+/* botones y elementos de interfaz */
+.button-pink, .btn-primary {
+  background-color: #da459c;
+  color: white;
+  border: 1px solid #da3796;
+  padding: 10px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+}
+
+.button-pink:hover, .btn-primary:hover {
+  background-color: #bf3585;
+  border-color: #bf3585;
+  color: white;
+  cursor: pointer;
+}
+
+.button-pink:active, .btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  margin-top: 15px;
+}
+
+/* menu.html */
+h3 {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.btn-primary.btn-block {
+  margin-bottom: 12px;
+}
+
+/* sendmoney.html */
+h3.contact-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.list-group-item {
+  color: #495057;
+  font-size: 0.95rem;
+  padding: 12px 15px;
+}
+
+#contactList .list-group-item {
+  cursor: pointer;
+}
+
+.active-contact {
+  background-color: #fce4ec;
+  border-color: #f8bbd0;
+}
+
+.contact-name {
+  display: block;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.contact-details {
+  display: block;
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+/* transactions.html */
+#movimientosContainer {
+  max-height: 300px;    
+  overflow-y: auto;     
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  margin-bottom: 25px;
+}
